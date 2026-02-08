@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="9tTB65OJDwk71eqUkiTuNBImImSOO4LoneDYokwEEVM" />
+    <meta name="keywords" content="goldencallculator,calculator">
+    <title>Glass Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background">
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <div class="calculator">
+        <div class="display">
+            <div id="previous-operand" class="previous-operand"></div>
+            <div id="current-operand" class="current-operand"></div>
+        </div>
+        <div class="buttons">
+            <button class="btn span-2" onclick="calculator.clear()">AC</button>
+            <button class="btn" onclick="calculator.delete()">DEL</button>
+            <button class="btn operator" onclick="calculator.appendOperation('/')">÷</button>
+            <button class="btn" onclick="calculator.appendNumber('7')">7</button>
+            <button class="btn" onclick="calculator.appendNumber('8')">8</button>
+            <button class="btn" onclick="calculator.appendNumber('9')">9</button>
+            <button class="btn operator" onclick="calculator.appendOperation('*')">×</button>
+            <button class="btn" onclick="calculator.appendNumber('4')">4</button>
+            <button class="btn" onclick="calculator.appendNumber('5')">5</button>
+            <button class="btn" onclick="calculator.appendNumber('6')">6</button>
+            <button class="btn operator" onclick="calculator.appendOperation('-')">-</button>
+            <button class="btn" onclick="calculator.appendNumber('1')">1</button>
+            <button class="btn" onclick="calculator.appendNumber('2')">2</button>
+            <button class="btn" onclick="calculator.appendNumber('3')">3</button>
+            <button class="btn operator" onclick="calculator.appendOperation('+')">+</button>
+            <button class="btn" onclick="calculator.appendNumber('0')">0</button>
+            <button class="btn" onclick="calculator.appendNumber('.')">.</button>
+            <button class="btn span-2 equal" onclick="calculator.compute()">=</button>
+        </div>
+    </div>
+
+    <div class="footer">Made by Navaneeth and Abdulhadi</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
